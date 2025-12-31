@@ -1,0 +1,162 @@
+```ssh
+# ============================================================
+# SSH :: US–PRC NARRATIVE TENSION REPORT (Year-End Snapshot)
+# Date: 2025-12-31  (Asia/Kuala_Lumpur)
+# Mode: OBSERVATIONAL_ONLY  |  No prescriptions, no blame
+# Purpose: Place a "Narrative Calculator" marker + capture findings
+# Scope: US vs PRC narrative dynamics (macro) + transferability notes
+# ============================================================
+
+ENGINE="AEFP_NIMD_Narrative_Calculator"
+VERSION="2025.12.31_snapshot"
+MODE="OBSERVATIONAL_ONLY"
+ETHOS="Track tension (Λ), not correctness; conditional consequences only."
+
+# ------------------------------------------------------------
+# 0) Core Definitions (operational, not mathematical)
+# ------------------------------------------------------------
+DEF.NARRATIVE_TENSION = "Sustained interpretive/emotional pressure used to maintain mobilization or coherence."
+DEF.NARRATIVE_DEBT    = "Accumulated explanatory cost required to justify prolonged high tension over time."
+DEF.NIMD              = "Narrative Interference / Modulation: amplification, de-contexting, template reuse."
+
+# ------------------------------------------------------------
+# 1) High-Level Claim (non-conclusive)
+# ------------------------------------------------------------
+OBS.CLAIM_01 = """
+The US does not need a symmetric 'grand propaganda' posture to be effective.
+A frequently effective posture is non-symmetric: avoid feeding the opponent's
+tension engine, and do not subsidize tension recovery.
+"""
+
+# ------------------------------------------------------------
+# 2) Structural Asymmetry: Why tension matters differently
+# ------------------------------------------------------------
+# PRC-side (structural tendencies, not moral judgment)
+PRC.TENSION_ROLE = [
+  "Legitimacy fuel: tension helps justify ongoing mobilization and control",
+  "External signaling: tension serves deterrence / bargaining signaling",
+  "Coherence glue: tension reduces internal narrative variance"
+]
+
+PRC.TENSION_SIDE_EFFECTS = [
+  "Hard-to-recycle: once tension is elevated, it is difficult to naturally cool without narrative loss",
+  "Debt accrual: prolonged high tension increases future explanatory requirements",
+  "Absorption property: many external reactions can be re-framed as validation of the threat narrative"
+]
+
+# US-side (structural tendencies, not moral judgment)
+US.POSTURE_ROLE = [
+  "Non-symmetric engagement: avoid entering the opponent's narrative arena on its terms",
+  "Preference for institutional levers: alliances, rules, industrial/tech constraints, durable frameworks",
+  "Selective escalation control: not every stimulus becomes a high-drama counter-narrative"
+]
+
+# ------------------------------------------------------------
+# 3) The 'One Thing' Hypothesis (as a testable observation)
+# ------------------------------------------------------------
+HYP.01 = """
+A frequently effective US posture is not to 'counter-propagandize' at equal intensity,
+but to avoid providing narrative fuel and avoid lowering the PRC tension burden.
+In effect: the PRC continues to pay the cost of maintaining elevated tension.
+"""
+
+HYP.01_CONDITIONALS = [
+  "IF PRC narrative requires sustained tension to maintain coherence, THEN prolonged tension increases narrative debt.",
+  "IF external reactions are quickly absorbed as 'proof of threat', THEN direct narrative confrontation can backfire (fueling).",
+  "IF US avoids symmetric narrative escalation, THEN PRC tension maintenance remains a self-funded cost center."
+]
+
+# ------------------------------------------------------------
+# 4) Why it can look 'effective without full awareness'
+# ------------------------------------------------------------
+OBS.CLAIM_02 = """
+This pattern may emerge from path dependence and institutional memory
+rather than a single, centrally designed master plan:
+often the strategy is 'avoid doing the wrong thing' (avoid subsidizing opponent coherence).
+"""
+
+# ------------------------------------------------------------
+# 5) NIMD Mechanics: where amplification tends to attach
+# ------------------------------------------------------------
+NIMD.ATTACH_POINTS = {
+  "External coupling (⇄)": [
+    "Cross-language re-framing",
+    "Template export/import",
+    "De-contexting via clips/headlines"
+  ],
+  "Stress amplification (⊗)": [
+    "Turn governance friction into regime-failure framing",
+    "Collapse time horizons (immediacy / brink narratives)"
+  ],
+  "Delayed residue (↓)": [
+    "Cognitive fatigue and disengagement",
+    "Lowered expectation baseline ('just don't get worse')"
+  ]
+}
+
+# ------------------------------------------------------------
+# 6) Minimal Early-Warning Indicators (no attribution)
+# ------------------------------------------------------------
+# These are structure signals, not proof of intent.
+INDICATORS.NIMD_HIGH = [
+  "Re-ignition: old events revived without new institutional triggers",
+  "Template convergence: highly similar headline grammar across outlets",
+  "Cross-language isomorphism within 24–72h (functionally equivalent frames)",
+  "Time misalignment: narrative peaks decouple from actual procedural timelines",
+  "High emotion / low procedure: fear-first headlines with missing process details"
+]
+
+INDICATORS.COORDINATION_RISK = [
+  "Repeated re-ignition + template convergence + cross-language isomorphism",
+  "Sustained tension without new facts for extended windows",
+  "Concentrated origin nodes repeatedly initiating identical frames"
+]
+
+# ------------------------------------------------------------
+# 7) Transferability Note: Taiwan lens (macro-to-micro mapping)
+# ------------------------------------------------------------
+# Not a claim about Taiwan; a mapping rule for analysis.
+MAP.TW_RULE = """
+When high tension is sustained, the primary cost often shifts from 'institutional collapse'
+to 'social and governance fatigue': cognitive fatigue, relationship cooling,
+and declining governance expectations. This residue can exist even while institutions function.
+"""
+
+MAP.TW_WHO_PAYS = {
+  "Tension output (forced maintenance)": [
+    "Mobilization actors (need ongoing attention/heat)",
+    "Confrontation structures (compromise interpreted as loss)",
+    "Attention economy nodes (engagement incentives)"
+  ],
+  "Residue payers (delayed cost)": [
+    "Low-mobilization citizens / middle voters",
+    "Institutional trust and governance throughput",
+    "Public discourse quality (procedural literacy declines)"
+  ]
+}
+
+# ------------------------------------------------------------
+# 8) Practical Research Protocol (headlines-only compatible)
+# ------------------------------------------------------------
+PROTOCOL.HEADLINES_ONLY = [
+  "Collect titles by month (2025-01..06 or extend) with language split (Trad/Simp).",
+  "Tag frames: HK-template / disorder-template / procedure-template / security-template.",
+  "Mark alignment to institutional triggers (Y/N/Unknown).",
+  "Detect re-ignition cycles and cross-language functional equivalence.",
+  "Classify outputs: E (event-driven), N (NIMD amplification), C (coordination-risk markers)."
+]
+
+# ------------------------------------------------------------
+# 9) Year-End Marker (the 'Narrative Calculator' stake)
+# ------------------------------------------------------------
+MARKER.2025_12_31 = """
+We place a Narrative Calculator marker today:
+(1) High narrative tension can be self-costly for the system that must maintain it.
+(2) Non-symmetric posture can be effective by avoiding 'fueling' and avoiding 'tension subsidies.'
+(3) NIMD can be detected structurally via headlines-only signals: re-ignition, template convergence,
+    cross-language isomorphism, and time misalignment.
+All of the above are observational claims; attribution requires separate evidence.
+"""
+
+# END
+```
